@@ -11,7 +11,7 @@ public class HttpImplementationTest {
 
 	@Test
 	void testHttpGetRequest() {
-		var result = new HttpImplementation().get(GET_ECHO.formatted("hello,%20Jeff!"));
-		assertTrue(result.contains("hello, Jeff!"));
+		var result = new HttpImplementation().get(GET_ECHO.formatted("hello,%20Yamato!"));
+		assertTrue(result.contains("hello, Yamato!"));
 	}
 }

@@ -1,6 +1,5 @@
 plugins {
 	id 'java'
-	id 'eclipse'
 }
 
 group = 'com.pragmatic.jefflangr'
@@ -11,9 +10,11 @@ repositories {
 }
 
 dependencies {
-	implementation 'com.fasterxml.jackson.core:jackson-databind:2.17.1'
-	testImplementation platform('org.junit:junit-bom:5.10.2')
+	implementation 'com.fasterxml.jackson.core:jackson-databind:2.17.0'
+	implementation 'org.mockito:mockito-core:5.11.0'
+	testImplementation platform('org.junit:junit-bom:5.9.3')
 	testImplementation 'org.junit.jupiter:junit-jupiter'
+	testImplementation 'org.mockito:mockito-junit-jupiter:5.11.0'
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
@@ -38,5 +39,5 @@ sourceSets {
 }
 
 tasks.withType(JavaCompile) {
-	options.release = 23
+	options.release = 21
 }

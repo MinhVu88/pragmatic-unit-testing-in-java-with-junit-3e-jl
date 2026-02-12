@@ -6,11 +6,11 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import com.pragmatic.jefflangr.util.Http;
 import com.pragmatic.jefflangr.util.HttpImplementation;
 
-public class AddressRetriever {
+public class AddressRetriever0 {
 	private final Http http;
 	private static final String SEARCH_URL = "https://nominatim.openstreetmap.org";
 
-	public AddressRetriever(Http http) {
+	public AddressRetriever0(Http http) {
 		this.http = http;
 	}
 
@@ -51,7 +51,7 @@ public class AddressRetriever {
 		double lat = 48.253832318;
 		double lon = 13.03499986;
 		
-		AddressRetriever retriever = new AddressRetriever(new HttpImplementation());
+		AddressRetriever0 retriever = new AddressRetriever0(new HttpImplementation());
 		System.out.println(retriever.retrieve(lat, lon));
 	}
 }
